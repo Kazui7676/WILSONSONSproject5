@@ -1,0 +1,19 @@
+{
+  "buildCommand": "pnpm run build:client",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "outputDirectory": "dist/spa",
+  "nodeVersion": "20.x",
+  "env": {
+    "NODE_ENV": "production"
+  },
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/index.ts"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
